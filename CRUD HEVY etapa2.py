@@ -3,7 +3,7 @@ exercicios = []
 
 def ler_texto(mensagem):
     while True:
-        texto = input(mensagem).strip()
+        texto = input(mensagem)
 
         if texto != "":
             return texto
@@ -70,7 +70,7 @@ def cadastrar():
 
         continuar = input(
             "\nDeseja cadastrar outro exercício? (s/n): "
-        ).strip().lower()
+        ).lower()
 
         if continuar != "s":
             break
@@ -152,7 +152,7 @@ def menu():
         print("4 - Excluir")
         print("5 - Sair")
 
-        opcao = input("Opção: ").strip()
+        opcao = input("Opção: ")
 
         if opcao == "1":
             cadastrar()
